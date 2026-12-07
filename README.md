@@ -1,6 +1,6 @@
 ### Hi, I'm Yaacov 👋
 
-QA engineer and task force QA lead in Ramat Gan, Israel. I test real-time training simulators for a living: full-system regression on every new version, ATP / ATR procedures, on-site acceptance with customers, and a lot of log reading to find out why things fail.
+QA engineer in Ramat Gan, Israel. I test real-time training simulators for a living: full-system regression on every new version, ATP / ATR procedures, on-site acceptance with customers, and a lot of log reading to find out why things fail.
 
 I design QA tools and have them built with AI: a log collector that gathers logs from 37 computers in about a minute, and a log analyzer that explains errors from the source code and drafts the bug report.
 
